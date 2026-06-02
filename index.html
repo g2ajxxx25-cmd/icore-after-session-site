@@ -547,6 +547,61 @@
       font-size: 14px;
     }
 
+    .qa-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .qa-item {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      overflow: hidden;
+    }
+
+    .qa-q {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 10px;
+      padding: 16px;
+      background: linear-gradient(90deg, var(--orange-soft), rgba(227, 245, 241, 0.55));
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.55;
+    }
+
+    .qa-a {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 10px;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .qa-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .qa-q .qa-mark {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .qa-a .qa-mark {
+      background: var(--green-soft);
+      color: var(--green-deep);
+    }
+
     .closing {
       text-align: center;
       background:
@@ -1048,6 +1103,52 @@
           <div class="payment">
             お支払い方法: 銀行振込（一括）/ クレジットカード（一括・4分割・12分割）/ VISAデビットカード（一括）<br>
             ※スタンダードコースのみクレジット12分割でのお支払いが可能です。
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="qa">
+        <div class="inner">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Q&A</span>
+              <h2 class="section-title">よくある質問</h2>
+            </div>
+            <p class="section-desc">説明会後に迷いやすいポイントを、資料のQA内容からまとめています。</p>
+          </div>
+          <div class="qa-list">
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>講義のアウトプット会に参加できない日があります。アーカイブはありますか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>全ての回にアーカイブがあります。後日振り返り受講が可能です。講義時間外にも、ペアワークやグループワークなど任意で仲間と振り返りやシェア会を実施できます。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>別の講座やスクールと重ねて学んでも大丈夫ですか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>もちろん構いません。ICOREでは、ビジネスを進める上で欠かせない土台や変わらない本質を扱うため、他の学びと並行しても長期的な飛躍につながりやすくなります。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>講座の受講定員はありますか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>あります。受講中のサポートを手厚く行うため、アドバンスは5名限定、スタンダードも人数上限に達し次第受付終了です。アンケート回答から決済完了順に受講枠が確保されます。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>アドバンスコースとスタンダードコースで迷っています</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>アドバンスは、すでにサービス提供経験があり、再現性のあるビジネス設計を代表と進めたい方向けです。スタンダードは、ビジネスの土台や本質を学び、個性で選ばれるサービスを形にしたい方におすすめです。既存受講生の多くはスタンダードを選んでいます。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>やりたいことが決まっていなくても受講できますか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>大丈夫です。受講前からやりたいことが見えている方もいれば、自己理解を通して明確にしていく方もいます。スキルや価値がないと思わず、一緒に見つけていく講座です。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>受講生はどのようなサービスを形にしていますか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>人それぞれで、幅広いジャンルがあります。スクール事業、料理、暮らし、ファッション、コーチング、コンサル、色彩心理、カメラなど、想い・強み・好奇心を棚卸ししながら形にしていきます。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>直接みくさん・アンディさんから質問やアドバイスをもらえますか？</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>可能です。受講中に相談できるチャットだけでなく、講義への質問会や個別相談会でも質問できます。卒業後もコミュニティで毎月コンサル会があるため安心です。</span></p>
+            </article>
+            <article class="qa-item">
+              <h3 class="qa-q"><span class="qa-mark">Q</span><span>卒業後コミュニティの参加料金を教えてください</span></h3>
+              <p class="qa-a"><span class="qa-mark">A</span><span>月額9,800円（税込）です。卒業後98%の方が参加しており、過去アーカイブやコンテンツ、毎月の公開コンサル、特別イベント、資料テンプレートなどを一律料金で利用できます。</span></p>
+            </article>
           </div>
         </div>
       </section>
